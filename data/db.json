@@ -194,18 +194,5 @@
       }
     }
   },
-  "adminUsers": [
-    {
-      "id": "adm-1",
-      "email": "admin1@buhugu.org",
-      "name": "Primary Administrator",
-      "passwordHash": "HopeForAll2026!"
-    },
-    {
-      "id": "adm-2",
-      "email": "admin2@buhugu.org",
-      "name": "Field Administrator",
-      "passwordHash": "HopeForAll2026!"
-    }
-  ]
+  "adminUsers": []
 }
